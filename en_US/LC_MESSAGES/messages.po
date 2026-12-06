@@ -21,6 +21,9 @@ msgstr "notestock"
 msgid "よくある質問"
 msgstr "FAQ"
 
+msgid "機能紹介"
+msgstr "Feature Overview (Japanese)"
+
 msgid "ログイン"
 msgstr "Login"
 

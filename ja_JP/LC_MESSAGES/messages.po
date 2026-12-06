@@ -10,6 +10,9 @@ msgstr "notestock"
 msgid "よくある質問"
 msgstr "よくある質問"
 
+msgid "機能紹介"
+msgstr "機能紹介"
+
 msgid "ログイン"
 msgstr "ログイン"
 
