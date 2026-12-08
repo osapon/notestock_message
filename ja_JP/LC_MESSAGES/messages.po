@@ -1381,6 +1381,9 @@ msgstr "このアカウントに関する検索は、こちらからできます
 msgid "TIPS_GLOBAL_SEARCH"
 msgstr "notestockで公開設定にしているアカウントの投稿を検索するなら、グローバル検索から。プルダウンからアカウントの検索も可能です。"
 
+msgid "TIPS_PUBLIC_VIEW"
+msgstr "投稿非公開では、ログインしないと検索が使えません。ログインしなくても検索したい場合は、基本設定で公開ページ・投稿検索を設定してください。"
+
 msgid "Tipsの再表示"
 msgstr "Tipsの再表示"
 
